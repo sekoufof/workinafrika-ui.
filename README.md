@@ -1,36 +1,125 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# WorkIn Afrika — Interface utilisateur
 
-## Getting Started
+Plateforme web de mise en relation emploi et candidats dans l’espace francophone africain. Interface moderne avec accueil, offres d’emploi, contact, connexion et inscription (candidat / employeur).
 
-First, run the development server:
+---
+
+## Fonctionnalités
+
+- **Accueil** : hero, présentation candidats/entreprises, offres à la une
+- **Emplois** : liste des offres avec filtres (pays, catégorie, type de contrat), recherche
+- **Contact / À propos** : formulaire et informations de contact
+- **Connexion** : email/mot de passe, « Se souvenir de moi », mot de passe oublié, connexion LinkedIn et Google
+- **Inscription** :
+  - **Candidat** : nom, prénom, genre, date de naissance, mail, téléphone, adresse, pays, ville/région, catégories d’alerte, mot de passe, photo de profil (facultatif)
+  - **Employeur** : nom de l’entreprise, téléphone, mail, mot de passe, logo, adresse, site web, taille d’entreprise, à propos, page LinkedIn, pays, ville, vidéo de présentation (optionnel), pièces justificatives RCCM
+
+---
+
+## Prérequis
+
+- **Node.js** 18.x ou plus récent ([télécharger](https://nodejs.org/))
+- **npm** (fourni avec Node.js) ou **yarn** / **pnpm**
+
+Vérifier les versions :
+
+```bash
+node -v   # ex. v20.x ou v22.x
+npm -v    # ex. 10.x
+```
+
+---
+
+## Télécharger et lancer le projet
+
+### 1. Récupérer le code
+
+**Option A — Cloner avec Git**
+
+```bash
+git clone https://github.com/VOTRE-UTILISATEUR/workinafrika-ui.git
+cd workinafrika-ui
+```
+
+Remplacez `VOTRE-UTILISATEUR` par le nom d’utilisateur ou l’organisation GitHub du dépôt.
+
+**Option B — Télécharger en ZIP**
+
+1. Sur la page GitHub du projet, cliquer sur **Code** → **Download ZIP**
+2. Extraire l’archive
+3. Ouvrir un terminal dans le dossier extrait
+
+### 2. Installer les dépendances
+
+```bash
+npm install
+```
+
+(ou `yarn install` / `pnpm install` si vous utilisez ces outils)
+
+### 3. Lancer l’application en mode développement
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+L’application est disponible à l’adresse : **http://localhost:3000**
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Modifier le code dans `app/` ou `components/` : la page se met à jour automatiquement.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 4. Arrêter le serveur
 
-## Learn More
+Dans le terminal où tourne `npm run dev`, appuyer sur **Ctrl + C**.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Autres commandes utiles
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+| Commande        | Description                                      |
+|-----------------|--------------------------------------------------|
+| `npm run dev`   | Lance le serveur de développement (port 3000)   |
+| `npm run build` | Génère la version de production                  |
+| `npm run start` | Lance le serveur après un `npm run build`        |
+| `npm run lint`  | Vérification du code avec ESLint                 |
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Structure du projet (résumé)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+workinafrika-ui/
+├── app/
+│   ├── page.tsx          # Page d’accueil
+│   ├── layout.tsx        # Layout global
+│   ├── globals.css       # Styles globaux
+│   ├── connexion/        # Connexion + mot de passe oublié
+│   ├── inscription/     # Inscription candidat / employeur
+│   ├── emplois/          # Liste des offres d’emploi
+│   └── contacts/         # Contact / À propos
+├── components/            # Composants réutilisables (Navbar, Footer, Hero, etc.)
+├── public/               # Fichiers statiques (images, logos)
+├── package.json
+├── tailwind.config.js
+└── README.md
+```
+
+---
+
+## Technologies
+
+- **Next.js 16** (React) — framework et routage
+- **React 19** — interface
+- **TypeScript** — typage
+- **Tailwind CSS** — mise en forme
+
+---
+
+## Licence
+
+Projet privé. Tous droits réservés.
+
+---
+
+## Support
+
+Pour toute question sur l’installation ou l’exécution du projet, ouvrir une issue sur le dépôt GitHub ou contacter l’équipe WorkIn Afrika.
