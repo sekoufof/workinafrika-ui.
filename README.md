@@ -120,6 +120,24 @@ Projet privé. Tous droits réservés.
 
 ---
 
+## Pousser le projet sur GitHub
+
+1. **Créer un dépôt sur GitHub**  
+   Sur [github.com](https://github.com), cliquer sur **New repository**. Nom suggéré : `workinafrika-ui`. Ne pas cocher « Initialize with README » si le projet a déjà un README.
+
+2. **Lier le dépôt et pousser** (à exécuter dans le dossier du projet) :
+   ```bash
+   git remote add origin https://github.com/VOTRE-UTILISATEUR/workinafrika-ui.git
+   git branch -M main
+   git push -u origin main
+   ```
+   Remplacer `VOTRE-UTILISATEUR` par votre nom d’utilisateur ou l’organisation GitHub.
+
+3. **Partager le lien**  
+   Envoyer l’URL du dépôt (ex. `https://github.com/VOTRE-UTILISATEUR/workinafrika-ui`) pour que d’autres puissent cloner ou télécharger le projet. Les instructions pour lancer le projet sont dans ce README et dans `docs/INSTRUCTIONS.md`.
+
+---
+
 ## Support
 
 Pour toute question sur l’installation ou l’exécution du projet, ouvrir une issue sur le dépôt GitHub ou contacter l’équipe WorkIn Afrika.
